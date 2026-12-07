@@ -1,6 +1,6 @@
 # Skuteczne prompty: AI jako pomocnik w nauce
 
-> **🎛 Konfigurator na żywo:** otwórz [`index.html`]([index.html](https://mateuszjan12lo.github.io/wartosciowe-prompty/)) (po włączeniu GitHub Pages: `https://mateuszjan12lo.github.io/wartosciowe-prompty/`). Wybierasz przedmiot, klasę, cel i ograniczenia, a prompt składa się sam. Poniżej gotowe 108 przykładów.
+> **🎛 Konfigurator na żywo:** otwórz [index.html]([index.html](https://mateuszjan12lo.github.io/wartosciowe-prompty/)).Wybierasz przedmiot, klasę, cel i ograniczenia, a prompt składa się sam. Poniżej gotowe 108 przykładów.
 
 ## Wzór: R-K-Z-F-O
 
